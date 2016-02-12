@@ -15,7 +15,7 @@ I developed my application which I called Milltooth to enable mobile phones user
 
 My objectives in developing this application are:
 1. Developing an application that enables real tine voice transmission over Bluetooth
-1. Developing an application that can be marketed
+2. Developing an application that can be marketed
 3. Developing an application that meets the modern computer technologies
 4. Reduce phone bills by enabling people in small ranges to contact with each other using Bluetooth waves with no extra fees
 5. Applying theoretical sciences that were learned during study
